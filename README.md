@@ -1,27 +1,22 @@
 # Scrabble
-Determines the winner of a scrabble game which each player enters a word and it determines the winner.
 
-# Try it!
-You can try this and more codes by entering this link: https://bit.ly/3u5JbIH
+A C program that scores one word per player (2 to 4 players) and prints the winner or any ties.
 
-To test the codes first you need to enter the directory, type on the terminal:
-- cd ReneBourdeth/
+## How it works
 
-To execute Python programs type on the terminal: 
-- python3 (filename).py
+Each letter has a point value, and the score of a word is the sum of its letters. Upper and lower case count the same, and other characters are ignored.
 
-To execute C programs type on the terminal: 
-- /make (filename)
-- ./(filename)
+![Letter values](https://user-images.githubusercontent.com/100564040/176275920-0a0af11a-f056-4f46-97d2-89947af384c7.png)
 
-# How it works / What it does
+## Build and run
 
-In the game of Scrabble, players(usually between 2-4) create words to score points, and the number of points is the sum of the point values of each letter in the word. 
-The program determines a winner by comparing each player's total word points.
+Needs the [CS50 library](https://github.com/cs50/libcs50).
 
-The programs determines the value of each letter using this chart:
-![image](https://user-images.githubusercontent.com/100564040/176275920-0a0af11a-f056-4f46-97d2-89947af384c7.png)
+```
+clang scrabble.c -o scrabble -lcs50
+./scrabble
+```
 
-# More info
-- https://scrabble.hasbro.com/en-us/rules
-- https://cs50.harvard.edu/x/2022/labs/2/
+## Credits
+
+Based on the [Scrabble lab](https://cs50.harvard.edu/x/2022/labs/2/) from Harvard's CS50x 2022.
